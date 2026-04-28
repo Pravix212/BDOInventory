@@ -21,3 +21,7 @@ Search across your entire inventory, retainers, armory chest, and glamour dresse
 1. Make sure you have **XIVLauncher** and **Dalamud** installed
 2. Open **XIVLauncher** → **Settings** → **Dalamud** → **Custom Plugin Repositories**
 3. Add this repository URL:https://github.com/Pravix212/BDOInventory#
+
+
+
+Feel free to reach out on discord if you have questions or feature requests: pravixx
