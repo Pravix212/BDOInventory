@@ -1,4 +1,4 @@
-# BDOInventory
+# BDOInventory - A Black Desert Online like Inventory feature for Final Fantasy XIV
 
 **A global item search plugin for Final Fantasy XIV** inspired by Black Desert Online's inventory system.
 
