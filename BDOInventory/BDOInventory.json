@@ -1,0 +1,15 @@
+{
+    "Author": "Pravix212",
+    "Name": "BDOInventory",
+    "InternalName": "BDOInventory",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "Global item search plugin inspired by Black Desert Online. Search your entire inventory, retainers, armory chest, glamour dresser, and more with a single hotkey.",
+    "Punchline": "Find any item instantly — across every inventory you own",
+    "DalamudApiLevel": 14,
+    "RepositoryUrl": "https://github.com/Pravix212/BDOInventory",
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "LoadPriority": 0,
+    "AcceptsFeedback": true,
+    "Tags": [ "inventory", "search", "qol", "retainer" ]
+}
